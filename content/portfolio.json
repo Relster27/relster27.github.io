@@ -4,7 +4,7 @@
     "alias": "Relster",
     "headline": "Hi, I'm Relster.",
     "role": "Pwner",
-    "summary": "I'm interested in low-level security and development. I also play CTFs, with pwn as my main category. I regularly write CTF write-ups—check them out here.",
+    "summary": "Interested in low-level security and development. I also play CTFs, with pwn as my main category—check my write-ups here.",
     "bio": "Hola! I'm Reinhard, also known online as Relster. I'm an undergraduate student at the School of Computer Science, Bina Nusantara University, with a passionate interest in low-level security stuff and development.",
     "image": "/images/profile.webp",
     "imageAlt": "Relster's profile picture",
@@ -133,7 +133,7 @@
     {
       "type": "challenge-list",
       "title": "CTF Challenges",
-      "description": "Pwn challenges I've authored for national CTF competitions, as well as other side projects.",
+      "description": "Pwn (Binary exploitation) challenges I've authored for national CTF competitions.",
       "repository": "https://github.com/Relster27/my-ctf-challenges/tree/main",
       "entries": [
         {
@@ -145,7 +145,7 @@
             "eBPF Map",
             "PLACEHOLDER"
           ],
-          "description": "A kernel exploitation challenge that utilizes an intended OOB in eBPF array map helper to perform a privilege escalation."
+          "description": "Kernel exploitation challenge that utilizes an intended OOB write in eBPF array map helper to perform a privilege escalation."
         },
         {
           "event": "IFEST CTF 2026",
