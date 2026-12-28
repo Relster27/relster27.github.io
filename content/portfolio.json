@@ -139,11 +139,13 @@
         {
           "event": "NCW 2026",
           "stage": "Qual & Final",
-          "name": "bad map · PLACEHOLDER",
+          "name": "bad map · ezspeedpwn",
           "url": "https://github.com/Relster27/my-ctf-challenges/tree/main/",
           "tags": [
             "eBPF Map",
-            "PLACEHOLDER"
+            "OOB",
+            "Format string",
+            "FSOP"
           ],
           "description": "Kernel exploitation challenge that utilizes an intended OOB write in eBPF array map helper to perform a privilege escalation."
         },
