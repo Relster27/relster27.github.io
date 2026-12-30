@@ -147,7 +147,7 @@
             "Format string",
             "FSOP"
           ],
-          "description": "Kernel exploitation challenge that utilizes an intended OOB write in eBPF array map helper to perform a privilege escalation."
+          "description": "Kernel exploitation challenge that utilizes an intended OOB write in eBPF array map helper to perform a privilege escalation; And a format string challenge using FSOP."
         },
         {
           "event": "IFEST CTF 2026",
